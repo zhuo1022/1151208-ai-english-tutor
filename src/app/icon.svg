@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 錯位陰影 -->
+  <path d="M21 7 H47 Q61 7 61 21 V40 Q61 54 47 54 H29 L14 62 L18 54 Q7 52 7 40 V21 Q7 7 21 7 Z" fill="#1F1A17"/>
+  <!-- 對話框 -->
+  <path d="M18 4 H44 Q58 4 58 18 V37 Q58 51 44 51 H26 L11 59 L15 51 Q4 49 4 37 V18 Q4 4 18 4 Z" fill="#FF6B57" stroke="#1F1A17" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- M -->
+  <path d="M19 38 V17 L31 30 L43 17 V38" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
